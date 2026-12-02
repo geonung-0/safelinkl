@@ -31,7 +31,7 @@ def analyze_url(raw_url: str) -> dict:
   host = parsed.hostname or ""
   ext = tldextract.extract(url)
 
-  # 1. 프로토콜 검사
+  # 1. 프로토콜 검사 hello
   if parsed.scheme != "https":
     score += 15
     reasons.append("HTTPS가 아닌 HTTP 연결 (+15)")
