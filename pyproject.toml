@@ -1,0 +1,17 @@
+[project]
+name = "safelinkl"
+version = "0.2.0"
+description = "Educational URL threat analysis prototype"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.36,<2.0",
+    "requests>=2.32,<3.0",
+    "beautifulsoup4>=4.12,<5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
